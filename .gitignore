@@ -10,3 +10,5 @@ dist/
 # extratos bancarios (dados pessoais)
 documentos/
 zagastos-*.csv
+# extratos baixados (dados bancários)
+importar/

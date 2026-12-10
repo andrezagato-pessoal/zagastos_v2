@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { FinanceProvider } from "@/contexts/FinanceContext";
+import { SignOutButton } from "@/components/AuthGate";
 import { Dashboard } from "@/components/Dashboard";
 import { TransactionList } from "@/components/TransactionList";
 import { RecurringManager } from "@/components/RecurringManager";
@@ -23,6 +24,7 @@ const Index = () => {
         <header className="sticky top-0 z-30 bg-background/80 backdrop-blur-lg border-b border-border pt-[env(safe-area-inset-top)]">
           <div className="max-w-lg mx-auto px-4 py-3 flex items-center justify-between">
             <h1 className="text-xl font-bold tracking-tight">💰 ZaGastos</h1>
+            <SignOutButton />
           </div>
         </header>
 
