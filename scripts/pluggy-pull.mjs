@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // Coleta transações do Pluggy (conexões do Meu Pluggy) e grava em importar/.
 // Não escreve no banco: quem processa o arquivo é a rotina /conferir do Claude Code.
 //
